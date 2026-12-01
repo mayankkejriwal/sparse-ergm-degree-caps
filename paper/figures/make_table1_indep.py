@@ -1,14 +1,14 @@
-"""Table 1 of the AoS draft from INDEPENDENT replicates (checks/sim/runs_indep/, produced by checks/sim/run_indep.sh):
-one chain per replicate from an Erdos-Renyi start, burn-in 200 sweeps (theta = 0) or 400 sweeps (theta = 0.5),
+"""Table 1 of the paper from INDEPENDENT replicates (checks/sim/runs_indep/, produced by checks/sim/run_indep.sh):
+one chain per replicate from an Erdos-Renyi start, burn-in 40 sweeps (150 for D = 20, theta = 0.5; see jobs_indep.txt),
 and the last sweep is the draw. lambda = 1 (e^beta = n/(n-1)).
 
 Estimators of theta and nominal 95% Wald intervals theta_hat +- 1.96 sqrt((I^{-1})_{22}/n), I at the estimate:
   D = 20 (growing-cap regime): closed forms with e^beta = 2(E-TE)/n and
       naive: TE/n = a^3/2;  one term: + (5/4) a^5 n^{-1/3};  two terms: + (49/12) a^7 n^{-2/3};
-      I = I_infinity (manuscript (4.4)).
+      I = I_infinity (manuscript eq. (2.9)).
   D = 4 (fixed cap): moment estimator solving grad chi_4(P) = s/n (naive), and the corrected estimator solving
       grad chi_4(P) + n^{-1/3} grad_P [ l_P(x*(P)) ] = s/n, with l the diamond term (a^5/4) P(spare>=3)^2 P(spare>=2)^2
-      (memo 9 Section 7; checks/clt/type_shift.py); I = I_4 (manuscript (4.3)).
+      (memo 9 Section 7; checks/clt/type_shift.py); I = I_4 (manuscript eq. (2.8)).
   For D = 4 both maps are tabulated on a grid around the truth and inverted by Newton steps on the interpolants.
 """
 import os as _os
