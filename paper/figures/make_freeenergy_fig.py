@@ -1,4 +1,4 @@
-"""Fig. (free energy) for the AoS draft: limiting transitive edges per node, d chi_D/d theta, and the asymptotic
+"""Fig. (free energy) for the paper: limiting transitive edges per node, d chi_D/d theta, and the asymptotic
 standard deviation of sqrt(n)(theta_hat - theta), sqrt((I^{-1})_{22}), against theta, for fixed caps D and the
 growing-cap limit D = infinity. e^beta = 1. Uses checks/clt/predict.py (stationarity equations (4.2), finite-difference
 Hessian of chi_D, which agrees with (4.3) to 2e-8; memo 9, cov_formula.py)."""

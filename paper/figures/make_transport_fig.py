@@ -1,4 +1,4 @@
-"""Fig. 3 of the AoS draft: village-fitted parameters transported to larger n, with and without the cap.
+"""Fig. 3 of the paper: village-fitted parameters transported to larger n, with and without the cap.
 Data: application/transport.json (memo 10, Section 5). Pooled parameters: borrowing (beta, theta) = (0.964, -0.710),
 D = 22; relatives (-0.034, 0.117), D = 12. Hub-start uncapped runs at n = 16,000 are short (30 + 20 sweeps)."""
 import os as _os

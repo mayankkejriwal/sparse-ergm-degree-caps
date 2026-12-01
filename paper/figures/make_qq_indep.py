@@ -1,4 +1,4 @@
-"""QQ figure for the AoS draft from independent replicates (table1_indep_z.npz, made by make_table1_indep.py).
+"""QQ figure for the paper from independent replicates (table1_indep_z.npz, made by make_table1_indep.py).
 Rows: D = 20 with two correction terms (theta = 0, 0.5); D = 4 with the total-derivative correction (theta = 0, 0.5).
 Columns: n = 4,000, 16,000, 64,000."""
 import numpy as np, matplotlib

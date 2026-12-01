@@ -1,5 +1,5 @@
 #!/bin/bash
-# Independent-replicate runs for Table 1 of the AoS draft (one chain per replicate from ER, last sweep only).
+# Independent-replicate runs for Table 1 of the paper (one chain per replicate from ER, last sweep only).
 # Burn-in 40 sweeps (150 for D=20, theta=0.5): TE reaches stationarity within ~10 (~80) sweeps in runs_clt trajectories.
 cd "$(dirname "$0")"
 mkdir -p runs_indep

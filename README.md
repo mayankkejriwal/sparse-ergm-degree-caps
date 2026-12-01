@@ -2,7 +2,9 @@
 
 This repository holds the code, exact certificates, formal (Lean) checks and simulation outputs for
 
-> M. Kejriwal. *Transitivity in sparse exponential random graph models with degree caps.* Submitted to the *Annals of Statistics*.
+> Mayank Kejriwal. *Transitivity in sparse exponential random graph models with degree caps.* Under review.
+>
+> To request the manuscript, please contact the author.
 
 It contains only code written for this project, together with the outputs that code produced. Third-party data are not included; see [Data](#data).
 
