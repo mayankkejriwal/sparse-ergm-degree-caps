@@ -6,6 +6,19 @@ This repository holds the code, exact certificates, formal (Lean) checks and sim
 
 It contains only code written for this project, together with the outputs that code produced. Third-party data are not included; see [Data](#data).
 
+## In plain terms
+
+In most social networks, two people who share a friend are much more likely to know each other than two people picked at random. Statisticians capture this "friends of friends become friends" pattern with *exponential random graph models* (ERGMs). These models are widely used in sociology, economics and public health, for example through the `ergm` package in R. One way to measure the pattern is to count the connections that are part of at least one triangle.
+
+This project asks whether that model still works for large networks in which each person has only a modest number of connections. The findings:
+
+- **Without a limit, the model breaks.** On large networks, almost all of the model's probability goes to a strange configuration in which one person is connected to nearly everyone (a "hub"). Standard simulation methods do not reveal this, because they stay stuck in realistic-looking networks.
+- **A cap on connections fixes it.** If no one may have more than a set number of connections, the model behaves well. Real data often come with such a cap: surveys that ask people to name at most a few contacts, or platforms with friend limits. The cap may grow with the network: for n people, up to a constant times n^(2/3).
+- **With the cap, the parameters can be estimated from a single network**, with standard errors that are valid in large networks.
+- **Checked on data.** The results are tested by simulation and on 150 networks of family ties and money lending from 75 villages in Karnataka, India.
+
+This repository lets anyone rerun those simulations, fits and checks.
+
 ## Contents
 
 | Folder | What it holds |
