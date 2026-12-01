@@ -1,0 +1,1 @@
+xargs -P 10 -I{} sh -c '{}' < jobs.txt  5959.15s user 227.72s system 74% cpu 2:18:17.39 total

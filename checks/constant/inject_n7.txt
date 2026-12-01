@@ -1,0 +1,3 @@
+n = 7 triangle-connected sets: 377619
+ variant new records checked 4948524 distinct keys 4948524 failures 0 max labels per node 5 max B1 per side 4
+ variant old records checked 4948524 distinct keys 4948524 failures 0 max labels per node 0 max B1 per side 0

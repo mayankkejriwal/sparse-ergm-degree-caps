@@ -1,0 +1,81 @@
+./ergm_sim -n 1000 -lam 1 -theta -0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n1000_th-0.5_er.txt
+./ergm_sim -n 1000 -lam 1 -theta -0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 500 > runs/te_n1000_th-0.5_warm.txt
+./ergm_sim -n 1000 -lam 1 -theta 0 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n1000_th0_er.txt
+./ergm_sim -n 1000 -lam 1 -theta 0 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 500 > runs/te_n1000_th0_warm.txt
+./ergm_sim -n 1000 -lam 1 -theta 0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n1000_th0.5_er.txt
+./ergm_sim -n 1000 -lam 1 -theta 0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 500 > runs/te_n1000_th0.5_warm.txt
+./ergm_sim -n 1000 -lam 1 -theta 0 -m gw -L 1.5 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n1000_L1.5.txt
+./ergm_sim -n 1000 -lam 1 -theta 0 -m gw -L 2.0 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n1000_L2.0.txt
+./ergm_sim -n 1000 -lam 1 -theta 0 -m gw -L 2.5 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n1000_L2.5.txt
+./ergm_sim -n 1000 -lam 1 -theta 0 -m gw -L 3.0 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n1000_L3.0.txt
+./ergm_sim -n 1000 -lam 1 -theta 1.0 -c 0 -m te -burn 300 -sweeps 300 -every 10 -seed 14 > runs/fixed_n1000.txt
+./ergm_sim -n 2000 -lam 1 -theta -0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n2000_th-0.5_er.txt
+./ergm_sim -n 2000 -lam 1 -theta -0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 1000 > runs/te_n2000_th-0.5_warm.txt
+./ergm_sim -n 2000 -lam 1 -theta 0 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n2000_th0_er.txt
+./ergm_sim -n 2000 -lam 1 -theta 0 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 1000 > runs/te_n2000_th0_warm.txt
+./ergm_sim -n 2000 -lam 1 -theta 0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n2000_th0.5_er.txt
+./ergm_sim -n 2000 -lam 1 -theta 0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 1000 > runs/te_n2000_th0.5_warm.txt
+./ergm_sim -n 2000 -lam 1 -theta 0 -m gw -L 1.5 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n2000_L1.5.txt
+./ergm_sim -n 2000 -lam 1 -theta 0 -m gw -L 2.0 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n2000_L2.0.txt
+./ergm_sim -n 2000 -lam 1 -theta 0 -m gw -L 2.5 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n2000_L2.5.txt
+./ergm_sim -n 2000 -lam 1 -theta 0 -m gw -L 3.0 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n2000_L3.0.txt
+./ergm_sim -n 2000 -lam 1 -theta 1.0 -c 0 -m te -burn 300 -sweeps 300 -every 10 -seed 14 > runs/fixed_n2000.txt
+./ergm_sim -n 4000 -lam 1 -theta -0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n4000_th-0.5_er.txt
+./ergm_sim -n 4000 -lam 1 -theta -0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 2000 > runs/te_n4000_th-0.5_warm.txt
+./ergm_sim -n 4000 -lam 1 -theta 0 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n4000_th0_er.txt
+./ergm_sim -n 4000 -lam 1 -theta 0 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 2000 > runs/te_n4000_th0_warm.txt
+./ergm_sim -n 4000 -lam 1 -theta 0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n4000_th0.5_er.txt
+./ergm_sim -n 4000 -lam 1 -theta 0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 2000 > runs/te_n4000_th0.5_warm.txt
+./ergm_sim -n 4000 -lam 1 -theta 0 -m gw -L 1.5 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n4000_L1.5.txt
+./ergm_sim -n 4000 -lam 1 -theta 0 -m gw -L 2.0 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n4000_L2.0.txt
+./ergm_sim -n 4000 -lam 1 -theta 0 -m gw -L 2.5 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n4000_L2.5.txt
+./ergm_sim -n 4000 -lam 1 -theta 0 -m gw -L 3.0 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n4000_L3.0.txt
+./ergm_sim -n 4000 -lam 1 -theta 1.0 -c 0 -m te -burn 300 -sweeps 300 -every 10 -seed 14 > runs/fixed_n4000.txt
+./ergm_sim -n 8000 -lam 1 -theta -0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n8000_th-0.5_er.txt
+./ergm_sim -n 8000 -lam 1 -theta -0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 4000 > runs/te_n8000_th-0.5_warm.txt
+./ergm_sim -n 8000 -lam 1 -theta 0 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n8000_th0_er.txt
+./ergm_sim -n 8000 -lam 1 -theta 0 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 4000 > runs/te_n8000_th0_warm.txt
+./ergm_sim -n 8000 -lam 1 -theta 0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n8000_th0.5_er.txt
+./ergm_sim -n 8000 -lam 1 -theta 0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 4000 > runs/te_n8000_th0.5_warm.txt
+./ergm_sim -n 8000 -lam 1 -theta 0 -m gw -L 1.5 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n8000_L1.5.txt
+./ergm_sim -n 8000 -lam 1 -theta 0 -m gw -L 2.0 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n8000_L2.0.txt
+./ergm_sim -n 8000 -lam 1 -theta 0 -m gw -L 2.5 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n8000_L2.5.txt
+./ergm_sim -n 8000 -lam 1 -theta 0 -m gw -L 3.0 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n8000_L3.0.txt
+./ergm_sim -n 8000 -lam 1 -theta 1.0 -c 0 -m te -burn 300 -sweeps 300 -every 10 -seed 14 > runs/fixed_n8000.txt
+./ergm_sim -n 16000 -lam 1 -theta -0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n16000_th-0.5_er.txt
+./ergm_sim -n 16000 -lam 1 -theta -0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 8000 > runs/te_n16000_th-0.5_warm.txt
+./ergm_sim -n 16000 -lam 1 -theta 0 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n16000_th0_er.txt
+./ergm_sim -n 16000 -lam 1 -theta 0 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 8000 > runs/te_n16000_th0_warm.txt
+./ergm_sim -n 16000 -lam 1 -theta 0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n16000_th0.5_er.txt
+./ergm_sim -n 16000 -lam 1 -theta 0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 8000 > runs/te_n16000_th0.5_warm.txt
+./ergm_sim -n 16000 -lam 1 -theta 0 -m gw -L 1.5 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n16000_L1.5.txt
+./ergm_sim -n 16000 -lam 1 -theta 0 -m gw -L 2.0 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n16000_L2.0.txt
+./ergm_sim -n 16000 -lam 1 -theta 0 -m gw -L 2.5 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n16000_L2.5.txt
+./ergm_sim -n 16000 -lam 1 -theta 0 -m gw -L 3.0 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n16000_L3.0.txt
+./ergm_sim -n 16000 -lam 1 -theta 1.0 -c 0 -m te -burn 300 -sweeps 300 -every 10 -seed 14 > runs/fixed_n16000.txt
+./ergm_sim -n 32000 -lam 1 -theta -0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n32000_th-0.5_er.txt
+./ergm_sim -n 32000 -lam 1 -theta -0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 16000 > runs/te_n32000_th-0.5_warm.txt
+./ergm_sim -n 32000 -lam 1 -theta 0 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n32000_th0_er.txt
+./ergm_sim -n 32000 -lam 1 -theta 0 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 16000 > runs/te_n32000_th0_warm.txt
+./ergm_sim -n 32000 -lam 1 -theta 0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n32000_th0.5_er.txt
+./ergm_sim -n 32000 -lam 1 -theta 0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 16000 > runs/te_n32000_th0.5_warm.txt
+./ergm_sim -n 32000 -lam 1 -theta 0 -m gw -L 1.5 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n32000_L1.5.txt
+./ergm_sim -n 32000 -lam 1 -theta 0 -m gw -L 2.0 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n32000_L2.0.txt
+./ergm_sim -n 32000 -lam 1 -theta 0 -m gw -L 2.5 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n32000_L2.5.txt
+./ergm_sim -n 32000 -lam 1 -theta 0 -m gw -L 3.0 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n32000_L3.0.txt
+./ergm_sim -n 32000 -lam 1 -theta 1.0 -c 0 -m te -burn 300 -sweeps 300 -every 10 -seed 14 > runs/fixed_n32000.txt
+./ergm_sim -n 64000 -lam 1 -theta -0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n64000_th-0.5_er.txt
+./ergm_sim -n 64000 -lam 1 -theta -0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 32000 > runs/te_n64000_th-0.5_warm.txt
+./ergm_sim -n 64000 -lam 1 -theta 0 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n64000_th0_er.txt
+./ergm_sim -n 64000 -lam 1 -theta 0 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 32000 > runs/te_n64000_th0_warm.txt
+./ergm_sim -n 64000 -lam 1 -theta 0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 11 > runs/te_n64000_th0.5_er.txt
+./ergm_sim -n 64000 -lam 1 -theta 0.5 -m te -burn 300 -sweeps 300 -every 10 -seed 12 -inittri 32000 > runs/te_n64000_th0.5_warm.txt
+./ergm_sim -n 64000 -lam 1 -theta 0 -m gw -L 1.5 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n64000_L1.5.txt
+./ergm_sim -n 64000 -lam 1 -theta 0 -m gw -L 2.0 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n64000_L2.0.txt
+./ergm_sim -n 64000 -lam 1 -theta 0 -m gw -L 2.5 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n64000_L2.5.txt
+./ergm_sim -n 64000 -lam 1 -theta 0 -m gw -L 3.0 -burn 300 -sweeps 300 -every 10 -seed 13 -stopE 30 > runs/gw_n64000_L3.0.txt
+./ergm_sim -n 64000 -lam 1 -theta 1.0 -c 0 -m te -burn 300 -sweeps 300 -every 10 -seed 14 > runs/fixed_n64000.txt
+./ergm_sim -n 1000 -lam 1 -theta 0 -m lin -burn 300 -sweeps 300 -every 5 -seed 15 -stopE 20 > runs/lin_n1000.txt
+./ergm_sim -n 2000 -lam 1 -theta 0 -m lin -burn 300 -sweeps 300 -every 5 -seed 15 -stopE 20 > runs/lin_n2000.txt
+./ergm_sim -n 4000 -lam 1 -theta 0 -m lin -burn 300 -sweeps 300 -every 5 -seed 15 -stopE 20 > runs/lin_n4000.txt
+./ergm_sim -n 8000 -lam 1 -theta 0 -m lin -burn 300 -sweeps 300 -every 5 -seed 15 -stopE 20 > runs/lin_n8000.txt

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+checks/sim/ergm_sim
+application/ergm_fit
+data/
+.lake/

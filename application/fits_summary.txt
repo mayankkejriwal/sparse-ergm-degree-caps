@@ -1,0 +1,26 @@
+== layer borrowmoney: 75 villages, n median 211, cap D median 22 (range 12-41)
+  MLE convergence: max |gap|/sd at last iterate, median 0.05, max 0.24
+  beta-hat median 0.964 (IQR 0.780 to 1.091); lambda-hat = e^beta median 2.62
+  theta-hat median -0.680 (IQR -0.808 to -0.485; range -1.004 to 0.010)
+  SE(theta-hat): exact-model median 0.069 ; limit formula (n grad^2 chi_D)^-1 median 0.070 ; ratio median 0.96
+  pooled theta (inverse-variance) -0.710 +- 0.008 ; Cochran Q = 691 on 74 df (p < 1e-6)
+  closed-form theta minus MLE: median 0.435 (IQR 0.349 to 0.582) over 75 villages
+  GOF triangles                                observed median   270.00  model median   192.60   obs>model in 75/75 villages; median z    5.0
+  GOF share of TE in single-triangle classes   observed median     0.07  model median     0.28   obs>model in  0/75 villages; median z   -4.5
+  GOF largest class (edges)                    observed median   268.00  model median    68.65   obs>model in 75/75 villages; median z    3.3
+  GOF max degree                               observed median    22.00  model median    17.25   obs>model in 75/75 villages; median z    2.9
+  GOF degree variance                          observed median    17.04  model median    10.58   obs>model in 74/75 villages; median z    4.5
+  GOF number of classes                        observed median    19.00  model median    64.25   obs>model in  0/75 villages; median z   -5.3
+== layer rel: 75 villages, n median 211, cap D median 12 (range 7-26)
+  MLE convergence: max |gap|/sd at last iterate, median 0.06, max 0.31
+  beta-hat median -0.034 (IQR -0.272 to 0.196); lambda-hat = e^beta median 0.97
+  theta-hat median 0.190 (IQR -0.011 to 0.463; range -0.423 to 0.737)
+  SE(theta-hat): exact-model median 0.104 ; limit formula (n grad^2 chi_D)^-1 median 0.105 ; ratio median 0.98
+  pooled theta (inverse-variance) 0.117 +- 0.012 ; Cochran Q = 606 on 74 df (p < 1e-6)
+  closed-form theta minus MLE: median 0.331 (IQR 0.262 to 0.397) over 75 villages
+  GOF triangles                                observed median   238.00  model median   135.90   obs>model in 75/75 villages; median z    6.8
+  GOF share of TE in single-triangle classes   observed median     0.08  model median     0.39   obs>model in  0/75 villages; median z   -4.8
+  GOF largest class (edges)                    observed median    41.00  model median    26.70   obs>model in 66/75 villages; median z    1.4
+  GOF max degree                               observed median    12.00  model median    11.85   obs>model in 61/75 villages; median z    0.6
+  GOF degree variance                          observed median     5.92  model median     7.32   obs>model in 13/75 villages; median z   -1.9
+  GOF number of classes                        observed median    27.00  model median    59.55   obs>model in  0/75 villages; median z   -4.8

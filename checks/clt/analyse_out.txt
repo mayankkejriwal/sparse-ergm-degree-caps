@@ -1,0 +1,46 @@
+D=4 n=4000 th=0.0 chains=8 sweeps=64000 tau_int(TE)=1
+   E/n 0.7023 (limit 0.6945)   TE/n 0.2702 (limit 0.2590; +diamond nan; +5-vertex nan)
+   Var E/n 0.714 (limit 0.702)   Var TE/n 0.565 +- 0.004 (limit 0.539; finite-n nan)   Cov/n 0.444 (limit 0.423)
+   TE skew 0.016 excess kurt -0.005   diamonds 14.3 (a^5 n^{2/3}/4 = 63.1)  max degree seen 4
+D=4 n=4000 th=0.5 chains=8 sweeps=64000 tau_int(TE)=1
+   E/n 0.9792 (limit 0.9637)   TE/n 0.6370 (limit 0.6157; +diamond nan; +5-vertex nan)
+   Var E/n 0.741 (limit 0.738)   Var TE/n 0.864 +- 0.006 (limit 0.860; finite-n nan)   Cov/n 0.633 (limit 0.625)
+   TE skew -0.008 excess kurt 0.007   diamonds 51.3 (a^5 n^{2/3}/4 = 768.4)  max degree seen 4
+D=4 n=16000 th=0.0 chains=8 sweeps=32000 tau_int(TE)=1
+   E/n 0.6994 (limit 0.6943)   TE/n 0.2659 (limit 0.2589; +diamond nan; +5-vertex nan)
+   Var E/n 0.706 (limit 0.702)   Var TE/n 0.557 +- 0.007 (limit 0.539; finite-n nan)   Cov/n 0.436 (limit 0.423)
+   TE skew 0.007 excess kurt -0.018   diamonds 35.3 (a^5 n^{2/3}/4 = 158.8)  max degree seen 4
+D=4 n=16000 th=0.5 chains=8 sweeps=32000 tau_int(TE)=1
+   E/n 0.9734 (limit 0.9635)   TE/n 0.6288 (limit 0.6155; +diamond nan; +5-vertex nan)
+   Var E/n 0.720 (limit 0.738)   Var TE/n 0.840 +- 0.005 (limit 0.860; finite-n nan)   Cov/n 0.609 (limit 0.625)
+   TE skew 0.029 excess kurt 0.012   diamonds 125.6 (a^5 n^{2/3}/4 = 1934.5)  max degree seen 4
+D=20 n=4000 th=0.0 chains=8 sweeps=64000 tau_int(TE)=2
+   E/n 1.0957 (limit 1.0005)   TE/n 0.5965 (limit 0.5004; +diamond 0.5792; +5-vertex 0.5955)
+   Var E/n 2.525 (limit 2.001)   Var TE/n 2.025 +- 0.013 (limit 1.501; finite-n 2.009)   Cov/n 2.026 (limit 1.501)
+   TE skew 0.036 excess kurt -0.016   diamonds 90.2 (a^5 n^{2/3}/4 = 63.1)  max degree seen 20
+   theta-hat (truth 0.00): naive 0.0605  diamond-corrected 0.0109  sd 0.0253 (asymptotic 0.0258) from 2560 snapshots
+D=20 n=4000 th=0.5 chains=8 sweeps=64000 tau_int(TE)=39
+   E/n 4.3915 (limit 2.7397)   TE/n 3.9084 (limit 2.2397; +diamond 3.2002; +5-vertex 3.7378)
+   Var E/n 13.855 (limit 7.160)   Var TE/n 13.675 +- 0.252 (limit 6.666; finite-n 15.231)   Cov/n 13.525 (limit 6.663)
+   TE skew 0.004 excess kurt 0.019   diamonds 2371.2 (a^5 n^{2/3}/4 = 768.4)  max degree seen 20
+   theta-hat (truth 0.50): naive 0.7204  diamond-corrected 0.5901  sd 0.0233 (asymptotic 0.0232) from 2560 snapshots
+D=20 n=16000 th=0.0 chains=8 sweeps=32000 tau_int(TE)=2
+   E/n 1.0561 (limit 1.0001)   TE/n 0.5563 (limit 0.5001; +diamond 0.5497; +5-vertex 0.5561)
+   Var E/n 2.287 (limit 2.000)   Var TE/n 1.793 +- 0.016 (limit 1.500; finite-n 1.793)   Cov/n 1.788 (limit 1.500)
+   TE skew 0.050 excess kurt 0.014   diamonds 197.1 (a^5 n^{2/3}/4 = 158.8)  max degree seen 20
+   theta-hat (truth 0.00): naive 0.0359  diamond-corrected 0.0041  sd 0.0122 (asymptotic 0.0129) from 1280 snapshots
+D=20 n=16000 th=0.5 chains=8 sweeps=32000 tau_int(TE)=35
+   E/n 3.5989 (limit 2.7384)   TE/n 3.1024 (limit 2.2385; +diamond 2.8430; +5-vertex 3.0560)
+   Var E/n 11.522 (limit 7.156)   Var TE/n 11.088 +- 0.294 (limit 6.662; finite-n 11.176)   Cov/n 11.056 (limit 6.659)
+   TE skew -0.066 excess kurt 0.151   diamonds 3716.0 (a^5 n^{2/3}/4 = 1934.5)  max degree seen 20
+   theta-hat (truth 0.50): naive 0.6156  diamond-corrected 0.5324  sd 0.0119 (asymptotic 0.0116) from 1280 snapshots
+D=20 n=64000 th=0.0 chains=4 sweeps=4800 tau_int(TE)=2
+   E/n 1.0337 (limit 1.0000)   TE/n 0.5338 (limit 0.5000; +diamond 0.5313; +5-vertex 0.5338)
+   Var E/n 2.190 (limit 2.000)   Var TE/n 1.697 +- 0.036 (limit 1.500; finite-n 1.674)   Cov/n 1.693 (limit 1.500)
+   TE skew 0.010 excess kurt 0.020   diamonds 456.3 (a^5 n^{2/3}/4 = 400.0)  max degree seen 20
+   theta-hat (truth 0.00): naive 0.0217  diamond-corrected 0.0014  sd 0.0065 (asymptotic 0.0065) from 192 snapshots
+D=20 n=64000 th=0.5 chains=4 sweeps=4800 tau_int(TE)=25
+   E/n 3.2097 (limit 2.7380)   TE/n 2.7107 (limit 2.2382; +diamond 2.6189; +5-vertex 2.7034)
+   Var E/n 9.054 (limit 7.155)   Var TE/n 8.591 +- 0.751 (limit 6.661; finite-n 9.156)   Cov/n 8.574 (limit 6.658)
+   TE skew -0.098 excess kurt -0.042   diamonds 7127.2 (a^5 n^{2/3}/4 = 4873.4)  max degree seen 20
+   theta-hat (truth 0.50): naive 0.5656  diamond-corrected 0.5123  sd 0.0056 (asymptotic 0.0058) from 192 snapshots

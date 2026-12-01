@@ -1,0 +1,4 @@
+# n=1000 lam=1 theta=0 c=0.333333 model=lin L=2 gamma=2.30259 seed=15
+# sweep E T TE D K4 dmax acc
+b 4 13491 97847 13243 5360764 431427 175 0.3373
+STOP sweep=7 E=22742 (E/n=22.74 exceeds stopE)

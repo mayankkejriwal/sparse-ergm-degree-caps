@@ -1,0 +1,6 @@
+./ergm_sim -n 2000 -lam 1 -theta 0.5 -m te -inithub -stopE 1e9 -burn 50 -sweeps 50 -every 5 -seed 21 > runs_hub/hub_n2000_th0.5.txt
+./ergm_sim -n 4000 -lam 1 -theta 0.5 -m te -inithub -stopE 1e9 -burn 50 -sweeps 50 -every 5 -seed 21 > runs_hub/hub_n4000_th0.5.txt
+./ergm_sim -n 8000 -lam 1 -theta 0.5 -m te -inithub -stopE 1e9 -burn 50 -sweeps 50 -every 5 -seed 21 > runs_hub/hub_n8000_th0.5.txt
+./ergm_sim -n 4000 -lam 1 -theta 0 -m te -inithub -stopE 1e9 -burn 50 -sweeps 50 -every 5 -seed 21 > runs_hub/hub_n4000_th0.txt
+./ergm_sim -n 8000 -lam 1 -theta 0 -m te -inithub -stopE 1e9 -burn 50 -sweeps 50 -every 5 -seed 21 > runs_hub/hub_n8000_th0.txt
+./ergm_sim -n 16000 -lam 1 -theta 0 -m te -inithub -stopE 1e9 -burn 30 -sweeps 30 -every 5 -seed 21 > runs_hub/hub_n16000_th0.txt

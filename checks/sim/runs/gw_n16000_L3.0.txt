@@ -1,0 +1,4 @@
+# n=16000 lam=1 theta=0 c=0.333333 model=gw L=3 gamma=3.22678 seed=13
+# sweep E T TE D K4 dmax acc
+b 9 267254 2019021 260877 152110545 8297317 655 0.3273
+STOP sweep=15 E=512077 (E/n=32.00 exceeds stopE)

@@ -1,0 +1,26 @@
+2 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+3 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+4 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+5 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+6 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+7 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+8 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+9 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+10 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+11 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+12 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+13 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+14 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+15 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+16 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+17 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+18 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+19 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+20 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+25 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+30 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+40 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+60 worst r1 0.9998 worst r0 1.9995 min gap 0.0000
+worst r1 (np.float64(0.9997772496111459), (2, np.float64(8.25), np.float64(24.0), np.float64(0.0005530758394320508), np.float64(0.9997233898135155)))
+worst r0 (np.float64(1.9994969185768159), (2, np.float64(8.0), np.float64(24.0), np.float64(0.0003355188482896135), np.float64(0.9998321842799655)))
+min gap (np.float64(1.8432256025835433e-05), (2, np.float64(12.0), np.float64(24.0)))

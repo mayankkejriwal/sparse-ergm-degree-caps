@@ -1,0 +1,1 @@
+xargs -P 6 -I{} sh -c '{}' < jobs_hub.txt  576.75s user 18.47s system 53% cpu 18:41.78 total

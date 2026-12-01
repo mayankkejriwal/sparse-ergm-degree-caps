@@ -1,0 +1,48 @@
+./ergm_sim -n 64000 -lam 1 -theta 1 -m te -dcap 6 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n64000_th1_clique.txt
+./ergm_sim -n 64000 -lam 1 -theta 1 -m te -dcap 6  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n64000_th1_er.txt
+./ergm_sim -n 16000 -lam 1 -theta 1 -m te -dcap 6 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n16000_th1_clique.txt
+./ergm_sim -n 16000 -lam 1 -theta 1 -m te -dcap 6  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n16000_th1_er.txt
+./ergm_sim -n 4000 -lam 1 -theta 1 -m te -dcap 6 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n4000_th1_clique.txt
+./ergm_sim -n 4000 -lam 1 -theta 1 -m te -dcap 6  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n4000_th1_er.txt
+./ergm_sim -n 1000 -lam 1 -theta 1 -m te -dcap 6 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n1000_th1_clique.txt
+./ergm_sim -n 1000 -lam 1 -theta 1 -m te -dcap 6  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n1000_th1_er.txt
+./ergm_sim -n 64000 -lam 1 -theta 1 -m te -dcap 3 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n64000_th1_clique.txt
+./ergm_sim -n 64000 -lam 1 -theta 1 -m te -dcap 3  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n64000_th1_er.txt
+./ergm_sim -n 16000 -lam 1 -theta 1 -m te -dcap 3 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n16000_th1_clique.txt
+./ergm_sim -n 16000 -lam 1 -theta 1 -m te -dcap 3  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n16000_th1_er.txt
+./ergm_sim -n 4000 -lam 1 -theta 1 -m te -dcap 3 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n4000_th1_clique.txt
+./ergm_sim -n 4000 -lam 1 -theta 1 -m te -dcap 3  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n4000_th1_er.txt
+./ergm_sim -n 1000 -lam 1 -theta 1 -m te -dcap 3 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n1000_th1_clique.txt
+./ergm_sim -n 1000 -lam 1 -theta 1 -m te -dcap 3  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n1000_th1_er.txt
+./ergm_sim -n 64000 -lam 1 -theta 0.5 -m te -dcap 6 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n64000_th0.5_clique.txt
+./ergm_sim -n 64000 -lam 1 -theta 0.5 -m te -dcap 6  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n64000_th0.5_er.txt
+./ergm_sim -n 16000 -lam 1 -theta 0.5 -m te -dcap 6 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n16000_th0.5_clique.txt
+./ergm_sim -n 16000 -lam 1 -theta 0.5 -m te -dcap 6  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n16000_th0.5_er.txt
+./ergm_sim -n 4000 -lam 1 -theta 0.5 -m te -dcap 6 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n4000_th0.5_clique.txt
+./ergm_sim -n 4000 -lam 1 -theta 0.5 -m te -dcap 6  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n4000_th0.5_er.txt
+./ergm_sim -n 1000 -lam 1 -theta 0.5 -m te -dcap 6 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n1000_th0.5_clique.txt
+./ergm_sim -n 1000 -lam 1 -theta 0.5 -m te -dcap 6  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n1000_th0.5_er.txt
+./ergm_sim -n 64000 -lam 1 -theta 0.5 -m te -dcap 3 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n64000_th0.5_clique.txt
+./ergm_sim -n 64000 -lam 1 -theta 0.5 -m te -dcap 3  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n64000_th0.5_er.txt
+./ergm_sim -n 16000 -lam 1 -theta 0.5 -m te -dcap 3 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n16000_th0.5_clique.txt
+./ergm_sim -n 16000 -lam 1 -theta 0.5 -m te -dcap 3  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n16000_th0.5_er.txt
+./ergm_sim -n 4000 -lam 1 -theta 0.5 -m te -dcap 3 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n4000_th0.5_clique.txt
+./ergm_sim -n 4000 -lam 1 -theta 0.5 -m te -dcap 3  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n4000_th0.5_er.txt
+./ergm_sim -n 1000 -lam 1 -theta 0.5 -m te -dcap 3 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n1000_th0.5_clique.txt
+./ergm_sim -n 1000 -lam 1 -theta 0.5 -m te -dcap 3  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n1000_th0.5_er.txt
+./ergm_sim -n 64000 -lam 1 -theta 0 -m te -dcap 6 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n64000_th0_clique.txt
+./ergm_sim -n 64000 -lam 1 -theta 0 -m te -dcap 6  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n64000_th0_er.txt
+./ergm_sim -n 16000 -lam 1 -theta 0 -m te -dcap 6 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n16000_th0_clique.txt
+./ergm_sim -n 16000 -lam 1 -theta 0 -m te -dcap 6  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n16000_th0_er.txt
+./ergm_sim -n 4000 -lam 1 -theta 0 -m te -dcap 6 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n4000_th0_clique.txt
+./ergm_sim -n 4000 -lam 1 -theta 0 -m te -dcap 6  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n4000_th0_er.txt
+./ergm_sim -n 1000 -lam 1 -theta 0 -m te -dcap 6 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n1000_th0_clique.txt
+./ergm_sim -n 1000 -lam 1 -theta 0 -m te -dcap 6  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D6_n1000_th0_er.txt
+./ergm_sim -n 64000 -lam 1 -theta 0 -m te -dcap 3 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n64000_th0_clique.txt
+./ergm_sim -n 64000 -lam 1 -theta 0 -m te -dcap 3  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n64000_th0_er.txt
+./ergm_sim -n 16000 -lam 1 -theta 0 -m te -dcap 3 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n16000_th0_clique.txt
+./ergm_sim -n 16000 -lam 1 -theta 0 -m te -dcap 3  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n16000_th0_er.txt
+./ergm_sim -n 4000 -lam 1 -theta 0 -m te -dcap 3 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n4000_th0_clique.txt
+./ergm_sim -n 4000 -lam 1 -theta 0 -m te -dcap 3  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n4000_th0_er.txt
+./ergm_sim -n 1000 -lam 1 -theta 0 -m te -dcap 3 -initclique -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n1000_th0_clique.txt
+./ergm_sim -n 1000 -lam 1 -theta 0 -m te -dcap 3  -stopE 1e9 -burn 200 -sweeps 200 -every 10 -seed 31 > runs_cap/cap_D3_n1000_th0_er.txt

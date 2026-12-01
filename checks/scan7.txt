@@ -1,0 +1,7 @@
+TE: max x(H) over non-block graphs: 2/3 attained by v=7 e=9
+TE: block graphs with x != 1: [] count 0
+TE: graphs with x > 1: 0
+GWESP: largest lam with all non-block x(H) < 1 ~ 2.000000 (graphs up to 7 vertices)
+GWESP: first violators just above threshold (x, v, e): [(1.0000009999975, 7, 12), (1.0000004999987508, 7, 10), (1.0000004999987508, 7, 9)]
+Linear: max x(H): 20.999999999999996 (K_N gives the max)
+python3 -I exponent_scan.py 7  31.96s user 1.06s system 25% cpu 2:10.53 total
